@@ -147,11 +147,11 @@ All 3,000 or so essays are at [danielmiessler.com/blog](https://danielmiessler.c
 ## Latest videos
 
 <!-- YOUTUBE-LIST:START -->
+- [A Conversation with Brian Soby of Pretxt](https://www.youtube.com/watch?v=zfcw3lzCMqg)
 - [A Conversation with Alan Blount of Google Cloud](https://www.youtube.com/watch?v=cnCcPeGjLf0)
 - [Introducing CORE](https://www.youtube.com/watch?v=2ES6SnfmrAA)
 - [A Conversation With Jonathan Kreiner](https://www.youtube.com/watch?v=rJ-RC1fPZs0)
-- [A Conversation With Prajakta Jagdale](https://www.youtube.com/watch?v=f8UVw9O8fd8)
-- [Reverse Engineering with AI](https://www.youtube.com/watch?v=UbVYzvB4NFI)<!-- YOUTUBE-LIST:END -->
+- [A Conversation With Prajakta Jagdale](https://www.youtube.com/watch?v=f8UVw9O8fd8)<!-- YOUTUBE-LIST:END -->
 
 The show is [Unsupervised Learning on YouTube](https://youtube.com/@unsupervised-learning).
 
