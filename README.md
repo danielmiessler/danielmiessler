@@ -134,7 +134,7 @@ The pieces that carry the current thesis:
 **Latest posts** (auto-updated daily):
 
 <!-- BLOG-POST-LIST:START -->
-- [Defenders Are Limited by Their Own Organizations](https://danielmiessler.com/blog/defenders-limited-by-organizations?utm_source=rss&utm_medium=feed&utm_campaign=website)
+- [Attackers Are Tech-Limited and Defenders Are Organization-Limited](https://danielmiessler.com/blog/attackers-tech-limited-defenders-organization-limited?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Turning Two Stream Decks Into a Live Control Panel for the House](https://danielmiessler.com/blog/stream-deck-home-control?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Hugging Face, but ASI](https://danielmiessler.com/blog/hugging-face-but-asi?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Real Life Is Already a Game](https://danielmiessler.com/blog/real-life-is-already-a-game?utm_source=rss&utm_medium=feed&utm_campaign=website)
