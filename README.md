@@ -134,13 +134,13 @@ The pieces that carry the current thesis:
 **Latest posts** (auto-updated daily):
 
 <!-- BLOG-POST-LIST:START -->
+- [My Predictions for 2027](https://danielmiessler.com/blog/predictions-2027?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Jack Dorsey Wants All 6,000 Block Employees Reporting to Him](https://danielmiessler.com/blog/company-as-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [A Unified Theory of the Harness vs. Models Debate](https://danielmiessler.com/blog/harness-vs-models-unified-theory?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Dictation on a Foot Pedal, a Hotkey, and a Mouse Button](https://danielmiessler.com/blog/dictation-pedal-key-mouse?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [From Specifying Actions to Specifying What We Want](https://danielmiessler.com/blog/specifying-what-we-want?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Attackers Are Tech-Limited and Defenders Are Organization-Limited](https://danielmiessler.com/blog/attackers-tech-limited-defenders-organization-limited?utm_source=rss&utm_medium=feed&utm_campaign=website)
-- [Turning Two Stream Decks Into a Live Control Panel for the House](https://danielmiessler.com/blog/stream-deck-home-control?utm_source=rss&utm_medium=feed&utm_campaign=website)
-- [Hugging Face, but ASI](https://danielmiessler.com/blog/hugging-face-but-asi?utm_source=rss&utm_medium=feed&utm_campaign=website)<!-- BLOG-POST-LIST:END -->
+- [Turning Two Stream Decks Into a Live Control Panel for the House](https://danielmiessler.com/blog/stream-deck-home-control?utm_source=rss&utm_medium=feed&utm_campaign=website)<!-- BLOG-POST-LIST:END -->
 
 All 3,000 or so essays are at [danielmiessler.com/blog](https://danielmiessler.com/blog).
 
