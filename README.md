@@ -147,11 +147,11 @@ All 3,000 or so essays are at [danielmiessler.com/blog](https://danielmiessler.c
 ## Latest videos
 
 <!-- YOUTUBE-LIST:START -->
+- [Two Kinds of Taste](https://www.youtube.com/shorts/zAa7-_hR0LI)
 - [A Unified Theory of the Harness vs. Models Debate](https://www.youtube.com/watch?v=5Koxwsct0Tw)
 - [A Conversation with Brian Soby of Pretxt](https://www.youtube.com/watch?v=zfcw3lzCMqg)
 - [A Conversation with Alan Blount of Google Cloud](https://www.youtube.com/watch?v=cnCcPeGjLf0)
-- [Introducing CORE](https://www.youtube.com/watch?v=2ES6SnfmrAA)
-- [A Conversation With Jonathan Kreiner](https://www.youtube.com/watch?v=rJ-RC1fPZs0)<!-- YOUTUBE-LIST:END -->
+- [Introducing CORE](https://www.youtube.com/watch?v=2ES6SnfmrAA)<!-- YOUTUBE-LIST:END -->
 
 The show is [Unsupervised Learning on YouTube](https://youtube.com/@unsupervised-learning).
 
