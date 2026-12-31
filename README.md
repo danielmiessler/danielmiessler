@@ -147,7 +147,7 @@ All 3,000 or so essays are at [danielmiessler.com/blog](https://danielmiessler.c
 ## Latest videos
 
 <!-- YOUTUBE-LIST:START -->
-- [It&#39;s Time for Full Activation](https://www.youtube.com/watch?v=8CrgbSH5N_I)
+- [It&#39;s Time for Full Activation](https://www.youtube.com/watch?v=LN_FQ890wu0)
 - [Two Kinds of Taste](https://www.youtube.com/shorts/zAa7-_hR0LI)
 - [A Unified Theory of the Harness vs. Models Debate](https://www.youtube.com/watch?v=5Koxwsct0Tw)
 - [A Conversation with Brian Soby of Pretxt](https://www.youtube.com/watch?v=zfcw3lzCMqg)
