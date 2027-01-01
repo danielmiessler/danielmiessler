@@ -134,13 +134,13 @@ The pieces that carry the current thesis:
 **Latest posts** (auto-updated daily):
 
 <!-- BLOG-POST-LIST:START -->
+- [Two Hotkeys That Open an AI Session](https://danielmiessler.com/blog/two-hotkeys-ai-session?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [The Two Files That Run Our AI](https://danielmiessler.com/blog/two-files-run-our-ai?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Two AI Rules for 2027](https://danielmiessler.com/blog/two-ai-rules-for-2027?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Directly Responsible Agents](https://danielmiessler.com/blog/directly-responsible-agents?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [Two Kinds of Taste](https://danielmiessler.com/blog/two-kinds-of-taste?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - [My Predictions for 2027](https://danielmiessler.com/blog/predictions-2027?utm_source=rss&utm_medium=feed&utm_campaign=website)
-- [Jack Dorsey Wants All 6,000 Block Employees Reporting to Him](https://danielmiessler.com/blog/company-as-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=website)
-- [A Unified Theory of the Harness vs. Models Debate](https://danielmiessler.com/blog/harness-vs-models-unified-theory?utm_source=rss&utm_medium=feed&utm_campaign=website)<!-- BLOG-POST-LIST:END -->
+- [Jack Dorsey Wants All 6,000 Block Employees Reporting to Him](https://danielmiessler.com/blog/company-as-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=website)<!-- BLOG-POST-LIST:END -->
 
 All 3,000 or so essays are at [danielmiessler.com/blog](https://danielmiessler.com/blog).
 
